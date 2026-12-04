@@ -57,24 +57,24 @@ main { position: relative; }
 .brick-track:nth-child(3n):nth-child(odd) .brick { left: 55%; }
 .brick-track:nth-child(4n) .brick { background: #c65b65; }
 .brick-track:nth-child(5n) .brick { background: #875cac; }
-.brick-track:nth-child(2) { animation-delay: -2.5s; }
-.brick-track:nth-child(3) { animation-delay: -5s; }
-.brick-track:nth-child(4) { animation-delay: -7.5s; }
-.brick-track:nth-child(5) { animation-delay: -10s; }
-.brick-track:nth-child(6) { animation-delay: -12.5s; }
-.brick-track:nth-child(7) { animation-delay: -15s; }
-.brick-track:nth-child(8) { animation-delay: -17.5s; }
-.brick-track:nth-child(9) { animation-delay: -20s; }
-.brick-track:nth-child(10) { animation-delay: -22.5s; }
-.brick-track:nth-child(11) { animation-delay: -25s; }
-.brick-track:nth-child(12) { animation-delay: -27.5s; }
-.brick-track:nth-child(13) { animation-delay: -30s; }
-.brick-track:nth-child(14) { animation-delay: -32.5s; }
-.brick-track:nth-child(15) { animation-delay: -35s; }
-.brick-track:nth-child(16) { animation-delay: -37.5s; }
+.brick-track:nth-child(2) { animation-delay: -1.5s; }
+.brick-track:nth-child(3) { animation-delay: -3s; }
+.brick-track:nth-child(4) { animation-delay: -4.5s; }
+.brick-track:nth-child(5) { animation-delay: -6s; }
+.brick-track:nth-child(6) { animation-delay: -7.5s; }
+.brick-track:nth-child(7) { animation-delay: -9s; }
+.brick-track:nth-child(8) { animation-delay: -10.5s; }
+.brick-track:nth-child(9) { animation-delay: -12s; }
+.brick-track:nth-child(10) { animation-delay: -13.5s; }
+.brick-track:nth-child(11) { animation-delay: -15s; }
+.brick-track:nth-child(12) { animation-delay: -16.5s; }
+.brick-track:nth-child(13) { animation-delay: -18s; }
+.brick-track:nth-child(14) { animation-delay: -19.5s; }
+.brick-track:nth-child(15) { animation-delay: -21s; }
+.brick-track:nth-child(16) { animation-delay: -22.5s; }
 @keyframes brick-fall {
   from { transform: translateY(0); }
-  to { transform: translateY(calc(100% + 12px)); }
+  to { transform: translateY(calc(100% + 24px)); }
 }
 .hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; align-items: center; min-height: 590px; gap: 3rem; padding-block: 4rem; }
 .eyebrow { margin: 0 0 1.1rem; color: var(--forest); font-size: .74rem; font-weight: 700; letter-spacing: .16em; }
